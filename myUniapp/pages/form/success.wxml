@@ -1,0 +1,12 @@
+<view class="container">
+  <view class="success-icon">✅</view>
+  <view class="success-title">提交成功！</view>
+  <view class="success-text">
+    感谢您的留言，我们的客服人员将在 1 小时内与您取得联系
+  </view>
+  
+  <view class="btn-group">
+    <view class="btn btn-primary" bindtap="goHome">返回首页</view>
+    <view class="btn btn-default" bindtap="goBack">继续留言</view>
+  </view>
+</view>

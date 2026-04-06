@@ -1,0 +1,74 @@
+<view class="container" wx:if="{{caseInfo}}">
+  <!-- 图片轮播 -->
+  <view class="image-section">
+    <swiper class="image-swiper" indicator-dots="{{true}}">
+      <swiper-item wx:for="{{caseInfo.images}}" wx:key="*this">
+        <image class="case-image" src="{{item}}" mode="aspectFill"></image>
+      </swiper-item>
+    </swiper>
+  </view>
+
+  <!-- 基本信息 -->
+  <view class="info-section">
+    <view class="case-header">
+      <text class="case-category">{{caseInfo.category}}</text>
+      <text class="case-date">{{caseInfo.date}}</text>
+    </view>
+    <text class="case-title">{{caseInfo.title}}</text>
+    <text class="case-subtitle">{{caseInfo.subtitle}}</text>
+    <view class="case-tags">
+      <text class="case-tag" wx:for="{{caseInfo.tags}}" wx:for-item="tag" wx:key="*this">{{tag}}</text>
+    </view>
+  </view>
+
+  <!-- 客户信息 -->
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">客户信息</text>
+    </view>
+    <view class="client-info">
+      <view class="client-item">
+        <text class="client-label">客户名称</text>
+        <text class="client-value">{{caseInfo.client}}</text>
+      </view>
+      <view class="client-item">
+        <text class="client-label">所属行业</text>
+        <text class="client-value">{{caseInfo.category}}</text>
+      </view>
+      <view class="client-item">
+        <text class="client-label">服务时间</text>
+        <text class="client-value">{{caseInfo.date}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 项目挑战 -->
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">项目挑战</text>
+    </view>
+    <view class="content-text">
+      <text>{{caseInfo.challenge}}</text>
+    </view>
+  </view>
+
+  <!-- 解决方案 -->
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">解决方案</text>
+    </view>
+    <view class="content-text">
+      <text>{{caseInfo.solution}}</text>
+    </view>
+  </view>
+
+  <!-- 项目成果 -->
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">项目成果</text>
+    </view>
+    <view class="content-text">
+      <text>{{caseInfo.result}}</text>
+    </view>
+  </view>
+</view>

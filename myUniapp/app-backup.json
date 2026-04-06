@@ -1,0 +1,57 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/product/list",
+    "pages/product/detail",
+    "pages/product/category",
+    "pages/case/list",
+    "pages/case/detail",
+    "pages/about/about",
+    "pages/contact/contact",
+    "pages/news/list",
+    "pages/news/detail",
+    "pages/form/lead",
+    "pages/form/success"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#1890ff",
+    "navigationBarTitleText": "企业宣传小程序",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f5f5f5"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#1890ff",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "images/tabbar/home.png",
+        "selectedIconPath": "images/tabbar/home-active.png"
+      },
+      {
+        "pagePath": "pages/product/list",
+        "text": "产品",
+        "iconPath": "images/tabbar/product.png",
+        "selectedIconPath": "images/tabbar/product-active.png"
+      },
+      {
+        "pagePath": "pages/case/list",
+        "text": "案例",
+        "iconPath": "images/tabbar/case.png",
+        "selectedIconPath": "images/tabbar/case-active.png"
+      },
+      {
+        "pagePath": "pages/about/about",
+        "text": "关于",
+        "iconPath": "images/tabbar/about.png",
+        "selectedIconPath": "images/tabbar/about-active.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "style": "v2"
+}

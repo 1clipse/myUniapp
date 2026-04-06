@@ -1,0 +1,145 @@
+/* 线索收集页样式 */
+page {
+  padding-bottom: 200rpx;
+}
+
+.container {
+  padding-bottom: 40rpx;
+}
+
+/* 头部 */
+.form-header {
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  padding: 60rpx 30rpx;
+  text-align: center;
+  color: #fff;
+}
+
+.header-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 12rpx;
+}
+
+.header-subtitle {
+  font-size: 26rpx;
+  opacity: 0.9;
+}
+
+/* 表单卡片 */
+.form-card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin: 20rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 30rpx;
+  text-align: center;
+}
+
+/* 表单组 */
+.form-group {
+  margin-bottom: 28rpx;
+}
+
+.form-label {
+  font-size: 28rpx;
+  color: #333;
+  display: flex;
+  align-items: center;
+  margin-bottom: 12rpx;
+}
+
+.required {
+  color: #ff4d4f;
+  margin-right: 4rpx;
+}
+
+.form-input {
+  width: 100%;
+  height: 88rpx;
+  background: #f5f5f5;
+  border-radius: 8rpx;
+  padding: 0 24rpx;
+  font-size: 28rpx;
+  box-sizing: border-box;
+}
+
+.form-textarea {
+  width: 100%;
+  min-height: 200rpx;
+  background: #f5f5f5;
+  border-radius: 8rpx;
+  padding: 20rpx 24rpx;
+  font-size: 28rpx;
+  box-sizing: border-box;
+}
+
+/* 单选/多选 */
+.radio-group,
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.radio-item,
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  width: 50%;
+  margin-bottom: 16rpx;
+}
+
+.radio-text,
+.checkbox-text {
+  font-size: 28rpx;
+  color: #333;
+  margin-left: 12rpx;
+}
+
+/* 提交按钮 */
+.submit-btn {
+  width: 100%;
+  height: 96rpx;
+  line-height: 96rpx;
+  text-align: center;
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  color: #fff;
+  font-size: 32rpx;
+  font-weight: bold;
+  border-radius: 48rpx;
+  margin-top: 20rpx;
+}
+
+/* 温馨提示 */
+.tips-section {
+  background: #fff7e6;
+  border: 1rpx solid #ffd591;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  margin: 0 20rpx;
+}
+
+.tips-title {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #fa8c16;
+  display: flex;
+  align-items: center;
+  margin-bottom: 12rpx;
+}
+
+.tips-icon {
+  margin-right: 8rpx;
+}
+
+.tips-text {
+  font-size: 26rpx;
+  color: #666;
+  line-height: 1.6;
+}

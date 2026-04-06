@@ -1,0 +1,71 @@
+<view class="container">
+  <!-- 头部 -->
+  <view class="contact-header">
+    <text class="header-title">联系我们</text>
+    <text class="header-subtitle">{{customerService.workingHours}}</text>
+  </view>
+
+  <!-- 联系方式 -->
+  <view class="card">
+    <view class="section-title">联系方式</view>
+    <view class="contact-list">
+      <view class="contact-item" bindtap="makePhoneCall">
+        <view class="contact-icon">📞</view>
+        <view class="contact-content">
+          <text class="contact-label">客服热线</text>
+          <text class="contact-value">{{customerService.phone}}</text>
+        </view>
+      </view>
+      <view class="contact-item">
+        <view class="contact-icon">📱</view>
+        <view class="contact-content">
+          <text class="contact-label">微信</text>
+          <text class="contact-value">{{customerService.wechat}}</text>
+        </view>
+      </view>
+      <view class="contact-item">
+        <view class="contact-icon">📧</view>
+        <view class="contact-content">
+          <text class="contact-label">邮箱</text>
+          <text class="contact-value">{{enterprise.email}}</text>
+        </view>
+      </view>
+      <view class="contact-item">
+        <view class="contact-icon">📍</view>
+        <view class="contact-content">
+          <text class="contact-label">地址</text>
+          <text class="contact-value">{{enterprise.address}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 在线留言 -->
+  <view class="card">
+    <view class="section-title">在线留言</view>
+    <view class="form-group">
+      <text class="form-label">您的姓名</text>
+      <input class="form-input" placeholder="请输入您的姓名" />
+    </view>
+    <view class="form-group">
+      <text class="form-label">联系电话</text>
+      <input class="form-input" type="number" placeholder="请输入您的联系电话" />
+    </view>
+    <view class="form-group">
+      <text class="form-label">留言内容</text>
+      <textarea class="form-textarea" placeholder="请输入您的留言内容" />
+    </view>
+    <view class="submit-btn" bindtap="goToForm">提交留言</view>
+  </view>
+
+  <!-- 地图 -->
+  <view class="map-section">
+    <view class="map-wrapper" bindtap="openMap">
+      <image class="map-image" src="/images/map.jpg" mode="aspectFill"></image>
+      <view class="map-overlay">
+        <text class="map-text">点击查看地图导航</text>
+        <text class="map-icon">🗺️</text>
+      </view>
+    </view>
+  </view>
+</view>

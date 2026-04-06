@@ -1,0 +1,24 @@
+<view class="container">
+  <!-- 案例列表 -->
+  <view class="case-list">
+    <view class="case-item" wx:for="{{cases}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+      <image class="case-image" src="{{item.image}}" mode="aspectFill"></image>
+      <view class="case-content">
+        <text class="case-title">{{item.title}}</text>
+        <text class="case-customer">{{item.customer}}</text>
+        <view class="case-tags">
+          <text class="case-tag" wx:for="{{item.tags}}" wx:for-item="tag" wx:key="*this">{{tag}}</text>
+        </view>
+        <view class="case-footer">
+          <text class="case-date">{{item.date}}</text>
+          <view class="view-detail">查看详情</view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 返回顶部 -->
+  <view class="back-to-top {{scrollTop > 500 ? 'show' : ''}}" bindtap="backToTop">
+    <text class="top-icon">↑</text>
+  </view>
+</view>

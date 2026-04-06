@@ -1,0 +1,19 @@
+<view class="container" wx:if="{{newsInfo}}">
+  <view class="image-section">
+    <image class="news-banner" src="{{newsInfo.image}}" mode="aspectFill"></image>
+  </view>
+
+  <view class="info-section">
+    <view class="news-header">
+      <text class="news-category">{{newsInfo.category}}</text>
+      <text class="news-date">{{newsInfo.date}}</text>
+    </view>
+    <text class="news-title">{{newsInfo.title}}</text>
+  </view>
+
+  <view class="section">
+    <view class="content-text">
+      <text>{{newsInfo.content}}</text>
+    </view>
+  </view>
+</view>

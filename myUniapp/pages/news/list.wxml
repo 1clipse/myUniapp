@@ -1,0 +1,22 @@
+<view class="container">
+  <view class="news-list">
+    <view class="news-item" wx:for="{{news}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+      <image class="news-image" src="{{item.image}}" mode="aspectFill"></image>
+      <view class="news-content">
+        <text class="news-title">{{item.title}}</text>
+        <text class="news-summary">{{item.summary}}</text>
+        <view class="news-footer">
+          <view class="news-meta">
+            <text class="news-category">{{item.category}}</text>
+            <text class="news-date">{{item.date}}</text>
+          </view>
+          <view class="view-detail">查看详情</view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="back-to-top {{scrollTop > 500 ? 'show' : ''}}" bindtap="backToTop">
+    <text class="top-icon">↑</text>
+  </view>
+</view>

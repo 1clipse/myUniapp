@@ -1,0 +1,62 @@
+<view class="container">
+  <!-- 头部 -->
+  <view class="form-header">
+    <text class="header-title">在线留言</text>
+    <text class="header-subtitle">我们将在 1 小时内与您联系</text>
+  </view>
+
+  <!-- 表单 -->
+  <view class="form-card">
+    <view class="section-title">请填写您的信息</view>
+    
+    <view class="form-group">
+      <view class="form-label">
+        <text class="required">*</text>
+        <text>您的姓名</text>
+      </view>
+      <input class="form-input" placeholder="请输入您的姓名" data-field="name" bindinput="onInputChange" />
+    </view>
+
+    <view class="form-group">
+      <view class="form-label">
+        <text class="required">*</text>
+        <text>联系电话</text>
+      </view>
+      <input class="form-input" type="number" placeholder="请输入您的联系电话" data-field="phone" bindinput="onInputChange" />
+    </view>
+
+    <view class="form-group">
+      <view class="form-label">
+        <text>电子邮箱</text>
+      </view>
+      <input class="form-input" type="email" placeholder="请输入您的电子邮箱" data-field="email" bindinput="onInputChange" />
+    </view>
+
+    <view class="form-group">
+      <view class="form-label">
+        <text>公司名称</text>
+      </view>
+      <input class="form-input" placeholder="请输入您的公司名称" data-field="company" bindinput="onInputChange" />
+    </view>
+
+    <view class="form-group">
+      <view class="form-label">
+        <text>留言内容</text>
+      </view>
+      <textarea class="form-textarea" placeholder="请输入您的留言内容" data-field="content" bindinput="onInputChange" />
+    </view>
+
+    <view class="submit-btn" bindtap="submitForm">立即提交</view>
+  </view>
+
+  <!-- 温馨提示 -->
+  <view class="tips-section">
+    <view class="tips-title">
+      <text class="tips-icon">💡</text>
+      <text>温馨提示</text>
+    </view>
+    <text class="tips-text">1. 带 * 的为必填项，请务必填写完整</text>
+    <text class="tips-text">2. 我们承诺保护您的隐私，不会泄露您的信息</text>
+    <text class="tips-text">3. 提交后我们的客服人员将尽快与您取得联系</text>
+  </view>
+</view>

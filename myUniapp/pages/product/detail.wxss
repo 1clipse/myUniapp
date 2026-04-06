@@ -1,0 +1,259 @@
+page {
+  background-color: #f5f5f5;
+  padding-bottom: 200rpx;
+}
+
+.container {
+  padding: 0;
+}
+
+/* 图片轮播 */
+.image-section {
+  background: #fff;
+  padding: 20rpx 0;
+}
+
+.image-swiper {
+  width: 100%;
+  height: 600rpx;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+}
+
+.thumbnail-list {
+  display: flex;
+  justify-content: center;
+  padding: 20rpx 0;
+  gap: 12rpx;
+}
+
+.thumbnail-item {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 8rpx;
+  overflow: hidden;
+  border: 2rpx solid transparent;
+}
+
+.thumbnail-item.active {
+  border-color: #1890ff;
+}
+
+.thumbnail {
+  width: 100%;
+  height: 100%;
+}
+
+/* 基本信息 */
+.info-section {
+  background: #fff;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+}
+
+.price-section {
+  margin-bottom: 12rpx;
+}
+
+.price {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #ff4d4f;
+}
+
+.product-name {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 12rpx;
+}
+
+.product-desc {
+  font-size: 26rpx;
+  color: #999;
+  display: block;
+}
+
+/* 通用区块 */
+.section {
+  background: #fff;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+}
+
+.section-header {
+  margin-bottom: 20rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  border-left: 6rpx solid #1890ff;
+  padding-left: 16rpx;
+}
+
+/* 产品优势 */
+.advantages-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.advantage-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.advantage-item:last-child {
+  border-bottom: none;
+}
+
+.check-icon {
+  font-size: 32rpx;
+  color: #52c41a;
+  margin-right: 12rpx;
+  flex-shrink: 0;
+}
+
+.advantage-text {
+  font-size: 26rpx;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 产品规格 */
+.params-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.param-item {
+  display: flex;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.param-item:last-child {
+  border-bottom: none;
+}
+
+.param-name {
+  font-size: 26rpx;
+  color: #666;
+  width: 200rpx;
+  flex-shrink: 0;
+}
+
+.param-value {
+  font-size: 26rpx;
+  color: #333;
+  flex: 1;
+}
+
+/* 产品描述 */
+.desc-content {
+  padding: 10rpx 0;
+}
+
+.desc-text {
+  font-size: 26rpx;
+  color: #666;
+  line-height: 1.8;
+  display: block;
+}
+
+/* 应用场景 */
+.scenarios-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.scenario-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.scenario-item:last-child {
+  border-bottom: none;
+}
+
+.scenario-icon {
+  font-size: 40rpx;
+  margin-right: 16rpx;
+  flex-shrink: 0;
+}
+
+.scenario-content {
+  flex: 1;
+}
+
+.scenario-title {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.scenario-desc {
+  font-size: 24rpx;
+  color: #999;
+  display: block;
+  line-height: 1.6;
+}
+
+/* 底部操作栏 */
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #fff;
+  display: flex;
+  padding: 16rpx 20rpx;
+  box-shadow: 0 -2rpx 12rpx rgba(0, 0, 0, 0.08);
+  padding-bottom: calc(16rpx + env(safe-area-inset-bottom));
+}
+
+.bar-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16rpx;
+  border-radius: 12rpx;
+  background: #f5f5f5;
+  margin-right: 16rpx;
+}
+
+.bar-item:last-child {
+  margin-right: 0;
+}
+
+.bar-item.primary {
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+}
+
+.bar-icon {
+  font-size: 32rpx;
+  margin-bottom: 4rpx;
+}
+
+.bar-text {
+  font-size: 24rpx;
+  color: #333;
+}
+
+.bar-item.primary .bar-text {
+  color: #fff;
+  font-weight: bold;
+}
